@@ -1,0 +1,20 @@
+{
+  "name": "mrmd-table-engine-r-dplyr",
+  "version": "0.1.0",
+  "description": "R/dplyr engine plugin for MRMD linked tables",
+  "type": "module",
+  "main": "src/index.js",
+  "files": [
+    "src",
+    "README.md",
+    "spec.md",
+    "STATUS.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
